@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://127.0.0.1:3000/publikacijas-or-kiac/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>http://127.0.0.1:3000/publikacijas-or-kiac/</loc>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/publikacijas-or-kiac/biedriba-kiberizlukosanas-un-aizsardzibas-centrs-ir-kluvusi-par-sadarbibas-memoranda-parakstitaju-ar-rigas-valstspisletas-pasvaldibu/</loc>
+<lastmod>2026-12-13T15:01:47+02:00</lastmod>
+<image:image>
+<image:loc>http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/1/publikacija20261.jpg</image:loc>
+<image:title><![CDATA[Pixabay]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/publikacijas-or-kiac/kiberizlukosanas-un-aizsardzibas-centram-ir-pieskirts-uzticama-signalizetaja-statuss-trusted-flagger/</loc>
+<lastmod>2026-12-13T07:06:16+02:00</lastmod>
+<image:image>
+<image:loc>http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/3/publikacija20262.jpg</image:loc>
+<image:title><![CDATA[Pixabay]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>http://127.0.0.1:3000/publikacijas-or-kiac/kiberizlukosanas-un-aizsardzibas-centrs-ir-pievienojies-latvijas-nacionalas-kiberdrosibas-kopetencu-kopienai/</loc>
+<lastmod>2026-12-21T14:44:40+02:00</lastmod>
+<image:image>
+<image:loc>http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/4/cybersecimageforpost.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+</urlset>

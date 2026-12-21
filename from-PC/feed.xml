@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>PUBLIKĀCIJAS | KiAC</title>
+    <link href="http://127.0.0.1:3000/publikacijas-or-kiac/feed.xml" rel="self" />
+    <link href="http://127.0.0.1:3000/publikacijas-or-kiac" />
+    <updated>2026-12-21T14:44:40+02:00</updated>
+    <author>
+        <name>Kiberizlūkošanas un aizsardzības centrs</name>
+    </author>
+    <id>http://127.0.0.1:3000/publikacijas-or-kiac</id>
+
+    <entry>
+        <title>Kiberizlūkošanas un aizsardzības centrs ir pievienojies Latvijas nacionālās kiberdrošības kopetenču kopienai</title>
+        <author>
+            <name>Kiberizlūkošanas un aizsardzības centrs</name>
+        </author>
+        <link href="http://127.0.0.1:3000/publikacijas-or-kiac/kiberizlukosanas-un-aizsardzibas-centrs-ir-pievienojies-latvijas-nacionalas-kiberdrosibas-kopetencu-kopienai/"/>
+        <id>http://127.0.0.1:3000/publikacijas-or-kiac/kiberizlukosanas-un-aizsardzibas-centrs-ir-pievienojies-latvijas-nacionalas-kiberdrosibas-kopetencu-kopienai/</id>
+        <media:content url="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/4/cybersecimageforpost.jpg" medium="image" />
+            <category term="Ziņas"/>
+            <category term="Sadarbība"/>
+            <category term="NCC"/>
+            <category term="Kiberdrošība"/>
+            <category term="KiAC"/>
+            <category term="Jaunumi"/>
+            <category term="Eiropa"/>
+            <category term="ES"/>
+            <category term="ECCC"/>
+
+        <updated>2026-12-21T14:38:04+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/4/cybersecimageforpost.jpg" alt="" />
+                    Biedrība "Kiberizlūkošanas un aizsardzības centrs" (saīsināti – KiAC) ir pievienojies Latvijas nacionālās kiberdrošības kompetenču kopienai (NCC-LV), kura ir Latvijas Republikas Aizsardzības ministrijas pārraudzībā un kas ir daļa no lielās Eiropas Savienības kiberdrošības&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/4/cybersecimageforpost.jpg" class="type:primaryImage" alt="" /></p>
+                <p>Biedrība "<strong>Kiberizlūkošanas un aizsardzības centrs</strong>" (saīsināti – KiAC) ir pievienojies Latvijas nacionālās kiberdrošības kompetenču kopienai (NCC-LV), kura ir Latvijas Republikas Aizsardzības ministrijas pārraudzībā un kas ir daļa no lielās <strong>Eiropas Savienības kiberdrošības kompetenču kopienas</strong> (ECCC).</p>
+<p>Atbilstoši Eiropas Parlamenta un Padomes 2021. gada 21. maija regulu 2021/887 tika izveidots Eiropas Industriālais, tehnoloģiskais un pētnieciskais kiberdrošības kompetenču centrs, plašāk zināms kā Eiropas Kiberdrošības kompetenču centrs (ECCC).</p>
+<p>ECCC vispārējais mērķis ir veicināt pētniecību, inovāciju ieviešanu kiberdrošības jomā un atbalstīt kiberdrošības nozares politiku. Sadarbojoties ar Eiropas Savienības (ES) valstu koordinācijas centru tīklu (NCC), izveidot spēcīgu kiberdrošības kopienu.</p>
+<p>ECCC pamatuzdevumi ir:</p>
+<ol>
+<li>stiprināt ES kiberdrošības jomā, veicinot un attīstot pētniecības, akadēmiskās, sociālās, tehnoloģiskās un industriālās kiberdrošības spējas un iespējas, kas nepieciešamas, lai digitālajā vienotajā tirgū stiprinātu uzticēšanos un drošību, tostarp datu konfidencialitāti, integritāti un piekļūstamību;</li>
+<li>atbalstīt ES tehnoloģiskās spējas, iespējas un prasmes saistībā ar tīklu un informācijas sistēmu infrastruktūras, tostarp kritiskās infrastruktūras un ES plaši izmantotas aparatūras un programmatūras, noturību un uzticamību;</li>
+<li>sekmēt ES kiberdrošības industrijas globālo konkurētspēju, nodrošināt augstus kiberdrošības standartus visā ES un padarīt kiberdrošību par konkurētspējas priekšrocību citām ES industrijām.</li>
+</ol>
+<p>Tāpat saskaņā ar regulu katrai ES dalībvalstij tika uzdots izveidot savu Nacionālo koordinācijas centru (NCC), kas apzinātu nacionālo kiberdrošības komptenču kopienu, informētu kopienu par iespējām saņemt ES līdzfinansējumu ar kiberdrošību saistīto projektu īstenošanai, kā arī koordinētu un uzraudzītu tos kopienas dalībnieku projektus, kas tiek līdzfinansēti ar ECCC pārvaldīto finanšu instrumentu atbalstu.<br>Latvijas kiberdrošības koordinācijas centrs tika izveidots 2022.gadā.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Kiberizlūkošanas un aizsardzības centram ir piešķirts uzticamā signalizētāja statuss (trusted flagger)</title>
+        <author>
+            <name>Kiberizlūkošanas un aizsardzības centrs</name>
+        </author>
+        <link href="http://127.0.0.1:3000/publikacijas-or-kiac/kiberizlukosanas-un-aizsardzibas-centram-ir-pieskirts-uzticama-signalizetaja-statuss-trusted-flagger/"/>
+        <id>http://127.0.0.1:3000/publikacijas-or-kiac/kiberizlukosanas-un-aizsardzibas-centram-ir-pieskirts-uzticama-signalizetaja-statuss-trusted-flagger/</id>
+        <media:content url="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/3/publikacija20262.jpg" medium="image" />
+            <category term="Ziņas"/>
+            <category term="Trusted Flagger"/>
+            <category term="Sadarbība"/>
+            <category term="PTAC"/>
+            <category term="Kiberdrošība"/>
+            <category term="KiAC"/>
+            <category term="Jaunumi"/>
+            <category term="DPA"/>
+            <category term="Bērnu drošība"/>
+
+        <updated>2026-12-13T05:12:41+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/3/publikacija20262.jpg" alt="Pixabay" />
+                    Biedrībai "Kiberizlūkošanas un aizsardzības centrs" ar attiecīgās kompetentās iestādes (Patērētāju tiesību aizsardzības centra) lēmumu ir piešķirts uzticamā signalizētāja statuss (angļu valodā - Trusted Flagger) saskaņā ar Eiropas Parlamenta un Padomes Regulas (ES)&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/3/publikacija20262.jpg" class="type:primaryImage" alt="Pixabay" /></p>
+                <p>Biedrībai "<strong>Kiberizlūkošanas un aizsardzības centrs</strong>" ar attiecīgās kompetentās iestādes (Patērētāju tiesību aizsardzības centra) lēmumu ir <strong>piešķirts uzticamā signalizētāja statuss</strong> (angļu valodā - <em>Trusted Flagger</em>) saskaņā ar <a href="https://eur-lex.europa.eu/legal-content/LV/TXT/PDF/?uri=CELEX:32022R2065" target="_blank" rel="noopener noreferrer">Eiropas Parlamenta un Padomes Regulas (ES) 2022/2065 Digitālo pakalpojumu aktu (DPA)</a>.</p>
+<p>Biedrība ir iekļauta Eiropas Komisijas uzturētajā uzticamo signalizētāju reģistrā, lai atbilstoši savai kompetencei izvērtētu bērnu seksuālu izmantošanu atainojošus materiālus (BSIM) un kiberdrošības apdraudējumus, kā arī iesniegtu attiecīgus ziņojumus.</p>
+<p>DPA noteiktais uzticamā signalizētāja statuss piešķir ziņotājam īpašu priekšrocību ziņošanas jomā, proti, prioritāru ziņojumu izskatīšanu, un nosaka pienākumu tiešsaistes platformu pakalpojumu sniedzējiem, uz kuriem attiecas minētā regula, nodrošināt uzticamo signalizētāju iesniegto ziņojumu prioritāru izskatīšanu bez nepamatotas kavēšanās.</p>
+<p>Līdz šim Latvijā šāds statuss bija piešķirts tikai divām juridiskām personām, proti, Latvijas Universitātes Matemātikas un informātikas institūta (LU MII) struktūrvienībai  Kiberincidentu novēršanas institūcijai <em>CERT.LV (<a href="https://www.cert.gov.lv" target="_blank" rel="noopener noreferrer">cert.gov.lv</a>)</em>, <u>kas darbojas Latvijas Republikas Aizsardzības ministrijas pārraudzībā</u>, un Latvijas Drošāka interneta centra  (<em><a href="https://drossinternets.lv">drossinternets.lv</a></em>) Latvijas Interneta asociācijai.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Biedrība &quot;Kiberizlūkošanas un aizsardzības centrs&quot; ir kļūvusi par sadarbības memoranda parakstītāju ar Rīgas valstspilsētas pašvaldību</title>
+        <author>
+            <name>Kiberizlūkošanas un aizsardzības centrs</name>
+        </author>
+        <link href="http://127.0.0.1:3000/publikacijas-or-kiac/biedriba-kiberizlukosanas-un-aizsardzibas-centrs-ir-kluvusi-par-sadarbibas-memoranda-parakstitaju-ar-rigas-valstspisletas-pasvaldibu/"/>
+        <id>http://127.0.0.1:3000/publikacijas-or-kiac/biedriba-kiberizlukosanas-un-aizsardzibas-centrs-ir-kluvusi-par-sadarbibas-memoranda-parakstitaju-ar-rigas-valstspisletas-pasvaldibu/</id>
+        <media:content url="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/1/publikacija20261.jpg" medium="image" />
+            <category term="Ziņas"/>
+            <category term="Sadarbība"/>
+            <category term="Rīgas valstspilsētas pašvaldība"/>
+            <category term="Rīgas dome"/>
+            <category term="Kiberdrošība"/>
+            <category term="KiAC"/>
+            <category term="Jaunumi"/>
+            <category term="Bērnu drošība"/>
+
+        <updated>2026-10-12T12:00:00+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/1/publikacija20261.jpg" alt="Pixabay" />
+                    2026. gada 12. oktobrī biedrība "Kiberizlūkošanas un aizsardzības centrs" (KiAC) ir kļūvusi par Rīgas pašvaldības un nevalstisko organizāciju sadarbības memoranda parakstītāju. Memorands paredz nevalstisko organizāciju iesaistīšanu Rīgas domes saistošo noteikumu un attīstības&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="http://127.0.0.1:3000/publikacijas-or-kiac/media/posts/1/publikacija20261.jpg" class="type:primaryImage" alt="Pixabay" /></p>
+                
+  <p>
+    2026. gada 12. oktobrī biedrība "<strong>Kiberizlūkošanas un aizsardzības centrs</strong>" (KiAC) ir kļūvusi par <strong>Rīgas pašvaldības un nevalstisko organizāciju sadarbības memoranda parakstītāju.</strong>
+  </p>
+
+  <p>
+    Memorands paredz nevalstisko organizāciju iesaistīšanu Rīgas domes saistošo noteikumu un attīstības dokumentu izstrādē, priekšlikumu iesniegšanu un iespēju tos aizstāvēt Rīgas domes pastāvīgo komiteju un komisiju sēdēs, kā arī kopīgu projektu īstenošanu.
+  </p>
+
+  <p>
+    Atbilstoši biedrības darbības mērķiem īpaši aktuāls ir memoranda 7.7. apakšpunkts, kas paredz sadarbību ar Rīgas pašvaldības policiju drošības veicināšanas un noziedzības prevencijas jautājumos, kā arī 7.8. apakšpunkts, kas paredz sadarbību ar citām pašvaldības institūcijām atbilstoši to kompetencei.
+  </p>
+
+  <p>
+    Biedrība "Kiberizlūkošanas un aizsardzības centrs" pateicas Rīgas valstspilsētas pašvaldībai par iespēju pievienoties memorandam un īpaši uzsver, cik svarīga ir iespēja atbilstoši biedrības kompetencei un pieejamajiem resursiem sniegt atbalstu tiesībaizsardzības iestādēm un citām kompetentajām institūcijām bērnu seksuālas izmantošanas materiālu (BSIM) izplatības ierobežošanā, kā arī īstenot citus biedrības statūtos noteiktos mērķus.
+  </p>
+
+  <p>
+    
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
